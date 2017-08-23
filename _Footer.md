@@ -1,0 +1,1 @@
+L. Andersen. Program Analysis and Specialization for the C Programming Language. Master’s thesis, DIKU, University of Copenhagen, Copenhagen, Denmark, 1994.
