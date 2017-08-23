@@ -1,5 +1,7 @@
 * [Home](Home)
-* [Cookbook](Cookbook)
+* [Alias Analysis](Alias-Analysis)
+  1. [Summary](aa-summary)
+<!-- * [Cookbook](Cookbook)
 * [Frequently Asked Questions](Frequently-Asked-Questions)
 * [Troubleshooting](Troubleshooting)
 * [Printing in Chisel](Printing-in-Chisel)
@@ -24,7 +26,7 @@
   1. [Annotations: Extending Chisel and Firrtl](Annotations-Extending-Chisel-and-Firrtl)
   1. [Chisel3 vs Chisel2](Chisel3-vs-Chisel2)
   1. [Acknowledgements](Acknowledgements)
-  
+
  **Release Notes**
    * [03/23/17](release-notes-17-03-23)
    * [04/12/17](release-notes-17-04-12)
@@ -33,4 +35,4 @@
    * [05/25/17](release-notes-17-05-25)
    * [05/30/17](release-notes-17-05-30)
    * [06/22/17](release-notes-17-06-22)
-   * [07/19/17](release-notes-17-07-19)
+   * [07/19/17](release-notes-17-07-19) -->
