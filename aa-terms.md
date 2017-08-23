@@ -11,11 +11,17 @@ Field-sensitivity is the strategy that governs the way alias analysis models fie
      struct { int a, b; } x, y;
 
 - Field-sensitive approach models each field of each struct variable:
+```
 x.a, x.b, y.a, y.b
+```
 - Field-insensitive approach models each struct variable, but does not model their fields:
+```
 x.* , y.*
+```
 - Field-based approach models each field without modelling the struct variables:
+```
 \*.a, \*.b
+```
 
 ## Intra-Procedural v.s. Inter-Procedural:
 An intra-procedural alias analysis analyses the bodies of each functions. It does not consider how each function interact with other functions. Specifically, intra-procedural alias analysis does not handle pointer parameter passing or functions that return pointers. On the contrary, inter- procedural alias analysis deals with the pointer behaviours due to function calls.

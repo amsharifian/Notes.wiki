@@ -1,6 +1,7 @@
 * [Home](Home)
 * [Alias Analysis](Alias-Analysis)
   1. [Basic Terms](aa-terms)
+  1. [Algorithms](aa-algorithms)
 <!-- * [Cookbook](Cookbook)
 * [Frequently Asked Questions](Frequently-Asked-Questions)
 * [Troubleshooting](Troubleshooting)
